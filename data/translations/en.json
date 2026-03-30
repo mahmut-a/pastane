@@ -1,0 +1,191 @@
+{
+    "meta": {
+        "lang": "en",
+        "dir": "ltr",
+        "name": "English"
+    },
+    "nav": {
+        "home": "Home",
+        "products": "Products",
+        "about": "About Us",
+        "contact": "Contact",
+        "references": "References",
+        "cart": "Cart",
+        "order": "Order Now",
+        "menu": "Menu"
+    },
+    "hero": {
+        "badge": "Varto / Muş",
+        "title": "Varto's",
+        "titleHighlight": "Sweetest",
+        "titleEnd": "Stop",
+        "subtitle": "Traditional flavors, modern presentations and unchanging quality await you at Öz Diyarbakır Pastanesi.",
+        "exploreProducts": "Explore Products",
+        "contactUs": "Contact Us"
+    },
+    "sections": {
+        "whyUs": "Why Öz Diyarbakır?",
+        "whyUsSubtitle": "We produce daily with Varto's most natural ingredients without compromising quality.",
+        "quality": "Our Quality",
+        "categories": "Categories",
+        "flavors": "Our Flavors",
+        "viewAll": "View All",
+        "featuredProducts": "Featured Products",
+        "featuredSubtitle": "Signature flavors prepared with our masters' special recipes, most preferred by Varto people.",
+        "gallery": "Flavor Gallery",
+        "gallerySubtitle": "Works of art from our kitchen.",
+        "timeline": "Timeline",
+        "timelineSubtitle": "A journey from a small shop to the heart of Varto.",
+        "missionVision": "Our Mission & Vision",
+        "missionText": "We work to offer freshness in every slice and happiness in every bite. While preserving our traditional recipes, we also include innovations brought by the modern world in our kitchen.",
+        "references": "Our References",
+        "referencesSubtitle": "Corporate and individual organizations we serve with trust."
+    },
+    "product": {
+        "price": "Price",
+        "addToCart": "Add to Cart",
+        "view": "View",
+        "bestSeller": "Best Seller",
+        "new": "New",
+        "favorite": "Favorite",
+        "allCategories": "All",
+        "sortBy": "Recommended",
+        "sortPriceAsc": "Price: Low to High",
+        "sortPriceDesc": "Price: High to Low",
+        "sortNewest": "Newest",
+        "showMore": "Show More Flavors",
+        "dailyFresh": "Daily Fresh Production",
+        "noProductsInCategory": "No products found in this category."
+    },
+    "productsPage": {
+        "heroTitle": "Varto's",
+        "heroHighlight": "Sweet Legacy",
+        "heroSubtitle": "Unchanging taste and quality since 1974."
+    },
+    "cart": {
+        "title": "My Cart",
+        "subtitle": "Check your products before completing your order.",
+        "orderSummary": "Order Summary",
+        "emptyTitle": "Your Cart is Empty",
+        "emptyText": "You haven't added any products to your cart yet.",
+        "subtotal": "Subtotal",
+        "tax": "Tax (1%)",
+        "delivery": "Delivery",
+        "free": "Free",
+        "total": "Total",
+        "customerInfo": "Customer Information",
+        "customerName": "Full Name",
+        "customerNamePlaceholder": "Enter your full name",
+        "customerPhone": "Phone Number",
+        "customerPhonePlaceholder": "+90 5XX XXX XX XX",
+        "pickupDate": "Pickup Date",
+        "pickupDatePlaceholder": "Select your preferred pickup date",
+        "pickupDateOptional": "(Optional)",
+        "orderNote": "Order Note (Optional)",
+        "orderNotePlaceholder": "Write your requests like candles, special text, etc. here...",
+        "orderViaWhatsapp": "Order via WhatsApp",
+        "orderInfo": "Your order details will be automatically added to the message.",
+        "secureContact": "Secure & Fast Contact",
+        "remove": "Remove",
+        "requiredFields": "* required fields",
+        "storePickupInfo": "Orders are picked up from our store.",
+        "storePickupNote": "Store Pickup"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "We would be happy to host you at your flavor stop in Muş Varto.",
+        "badge": "Contact Information",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email",
+        "emailAvailability": "You can write to us 24/7.",
+        "workingHours": "Working Hours",
+        "weekdays": "Weekdays",
+        "weekend": "Weekend",
+        "viewOnMap": "View on Map",
+        "getDirections": "Get Directions",
+        "openInMaps": "Open in Google Maps",
+        "mapHint": "Click to navigate the map",
+        "callNow": "Call Now",
+        "branch": "Varto Main Branch"
+    },
+    "about": {
+        "heroTitle": "Varto's Sweetest Story",
+        "heroSubtitle": "A flavor journey blended with traditional flavors, modern touches and years of mastery, with love in its dough.",
+        "sinceBadge": "At Your Service Since 1974",
+        "exploreStory": "Explore Our Story",
+        "traditionalMastery": "Traditional Mastery",
+        "traditionalMasteryDesc": "We carry centuries-old recipes from our masters' hands to your tables in their purest form.",
+        "naturalIngredients": "Natural Ingredients",
+        "naturalIngredientsDesc": "We carefully select and use the freshest, additive-free and natural ingredients from our region.",
+        "customerSatisfaction": "Customer Satisfaction",
+        "customerSatisfactionDesc": "Your smile and trust are our biggest and only source of motivation.",
+        "branchTitle": "Our Varto Branch",
+        "branchSubtitle": "Warm, sincere and always fresh."
+    },
+    "footer": {
+        "description": "Varto's sweetest meeting point. We bring you the flavors we prepare with years of experience.",
+        "quickLinks": "Quick Links",
+        "ourProducts": "Our Products",
+        "contactInfo": "Contact Info",
+        "copyright": "© {year} Öz Diyarbakır Pastanesi. All rights reserved.",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfUse": "Terms of Use",
+        "followUs": "Follow Us",
+        "followUsText": "Follow our social media accounts to stay updated on our new flavors, special campaigns and events in Varto."
+    },
+    "cta": {
+        "title": "Order for your special occasions!",
+        "description": "We design custom cakes for birthdays, engagements, weddings, or special celebrations. Let's design your dream cake together.",
+        "callNow": "Call Now",
+        "whatsapp": "Whatsapp"
+    },
+    "language": {
+        "select": "Select Language",
+        "turkish": "Türkçe",
+        "english": "English",
+        "german": "Deutsch"
+    },
+    "404": {
+        "title": "Page Not Found",
+        "subtitle": "The page you are looking for does not exist or may have been moved.",
+        "backHome": "Back to Home"
+    },
+    "loading": {
+        "text": "Loading Flavors...",
+        "preparing": "Preparing"
+    },
+    "popup": {
+        "close": "Close",
+        "date": "Date",
+        "client": "Client",
+        "category": "Category"
+    },
+    "reviews": {
+        "title": "Customer Reviews",
+        "subtitle": "Share your experience with us!",
+        "sectionLabel": "What Our Customers Say",
+        "formTitle": "Leave a Review",
+        "ratingLabel": "Your Rating *",
+        "nameLabel": "Your Name *",
+        "namePlaceholder": "Enter your name",
+        "commentLabel": "Your Review *",
+        "commentPlaceholder": "Share your experience...",
+        "submitBtn": "Submit Review",
+        "submitting": "Submitting...",
+        "emptyText": "No reviews yet. Be the first to leave one!",
+        "successMsg": "✅ Your review has been received! It will be published after approval.",
+        "errorRating": "Please select a rating.",
+        "errorName": "Please enter your name.",
+        "errorComment": "Please write at least 5 characters.",
+        "errorSubmit": "Could not submit review.",
+        "errorConnection": "Connection error"
+    },
+    "accessibility": {
+        "skipToContent": "Skip to Content",
+        "openMenu": "Open Menu",
+        "closeMenu": "Close Menu",
+        "languageSelector": "Language Selector",
+        "socialMedia": "Social Media"
+    }
+}

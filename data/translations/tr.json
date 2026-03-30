@@ -1,0 +1,191 @@
+{
+    "meta": {
+        "lang": "tr",
+        "dir": "ltr",
+        "name": "Türkçe"
+    },
+    "nav": {
+        "home": "Ana Sayfa",
+        "products": "Ürünler",
+        "about": "Hakkımızda",
+        "contact": "İletişim",
+        "references": "Referanslar",
+        "cart": "Sepet",
+        "order": "Sipariş Ver",
+        "menu": "Menü"
+    },
+    "hero": {
+        "badge": "Varto / Muş",
+        "title": "Varto'nun",
+        "titleHighlight": "En Tatlı",
+        "titleEnd": "Durağı",
+        "subtitle": "Geleneksel lezzetler, modern sunumlarla ve değişmeyen kalite anlayışıyla Öz Diyarbakır Pastanesi'nde sizleri bekliyor.",
+        "exploreProducts": "Ürünleri Keşfedin",
+        "contactUs": "Bize Ulaşın"
+    },
+    "sections": {
+        "whyUs": "Neden Öz Diyarbakır?",
+        "whyUsSubtitle": "Kaliteden ödün vermeden, Varto'nun en doğal malzemeleriyle günlük üretim yapıyoruz.",
+        "quality": "Kalitemiz",
+        "categories": "Kategoriler",
+        "flavors": "Lezzetlerimiz",
+        "viewAll": "Tümünü Gör",
+        "featuredProducts": "Öne Çıkan Ürünler",
+        "featuredSubtitle": "Varto halkının en çok tercih ettiği, ustalarımızın özel tarifiyle hazırlanan imza lezzetler.",
+        "gallery": "Lezzet Galerisi",
+        "gallerySubtitle": "Mutfağımızdan çıkan sanat eserleri.",
+        "timeline": "Zaman Tüneli",
+        "timelineSubtitle": "Küçük bir dükkandan Varto'nun kalbine uzanan yolculuk.",
+        "missionVision": "Misyonumuz & Vizyonumuz",
+        "missionText": "Her dilimde tazelik, her lokmada mutluluk sunmak için çalışıyoruz. Geleneksel tariflerimizi korurken, modern dünyanın getirdiği yenilikleri de mutfağımıza dahil ediyoruz.",
+        "references": "Referanslarımız",
+        "referencesSubtitle": "Güvenle hizmet verdiğimiz kurumsal ve bireysel organizasyonlar."
+    },
+    "product": {
+        "price": "Fiyat",
+        "addToCart": "Sepete Ekle",
+        "view": "İncele",
+        "bestSeller": "Çok Satan",
+        "new": "Yeni",
+        "favorite": "Favori",
+        "allCategories": "Tümü",
+        "sortBy": "Önerilen Sıralama",
+        "sortPriceAsc": "Fiyata Göre Artan",
+        "sortPriceDesc": "Fiyata Göre Azalan",
+        "sortNewest": "En Yeniler",
+        "showMore": "Daha Fazla Lezzet Göster",
+        "dailyFresh": "Günlük Taze Üretim",
+        "noProductsInCategory": "Bu kategoride ürün bulunamadı."
+    },
+    "productsPage": {
+        "heroTitle": "Varto'nun",
+        "heroHighlight": "Tatlı Mirası",
+        "heroSubtitle": "1974'ten beri değişmeyen lezzet ve kalite."
+    },
+    "cart": {
+        "title": "Sepetim",
+        "subtitle": "Siparişinizi tamamlamadan önce ürünlerinizi kontrol edin.",
+        "orderSummary": "Sipariş Özeti",
+        "emptyTitle": "Sepetiniz Boş",
+        "emptyText": "Henüz sepetinize ürün eklemediniz.",
+        "subtotal": "Ara Toplam",
+        "tax": "KDV (%1)",
+        "delivery": "Teslimat",
+        "free": "Ücretsiz",
+        "total": "Genel Toplam",
+        "customerInfo": "Müşteri Bilgileri",
+        "customerName": "Adınız Soyadınız",
+        "customerNamePlaceholder": "Adınızı ve soyadınızı girin",
+        "customerPhone": "Telefon Numaranız",
+        "customerPhonePlaceholder": "05XX XXX XX XX",
+        "pickupDate": "Teslim Alma Tarihi",
+        "pickupDatePlaceholder": "İstediğiniz teslim alma tarihini seçin",
+        "pickupDateOptional": "(İsteğe Bağlı)",
+        "orderNote": "Sipariş Notu (İsteğe Bağlı)",
+        "orderNotePlaceholder": "Mum, özel yazı vb. isteklerinizi buraya yazabilirsiniz...",
+        "orderViaWhatsapp": "WhatsApp ile Sipariş Ver",
+        "orderInfo": "Sipariş detaylarınız otomatik olarak mesajın içine eklenecektir.",
+        "secureContact": "Güvenli & Hızlı İletişim",
+        "remove": "Kaldır",
+        "requiredFields": "* zorunlu alanlar",
+        "storePickupInfo": "Siparişler mağazamızdan teslim edilmektedir.",
+        "storePickupNote": "Mağazadan Teslim"
+    },
+    "contact": {
+        "title": "Bize Ulaşın",
+        "subtitle": "Muş Varto'daki lezzet durağınızda sizleri ağırlamaktan mutluluk duyarız.",
+        "badge": "İletişim Bilgileri",
+        "address": "Adres",
+        "phone": "Telefon",
+        "email": "E-posta",
+        "emailAvailability": "7/24 bize yazabilirsiniz.",
+        "workingHours": "Çalışma Saatleri",
+        "weekdays": "Hafta İçi",
+        "weekend": "Hafta Sonu",
+        "viewOnMap": "Haritada Gör",
+        "getDirections": "Yol Tarifi Al",
+        "openInMaps": "Google Maps'te Aç",
+        "mapHint": "Haritada gezinmek için tıklayın",
+        "callNow": "Hemen Ara",
+        "branch": "Varto Merkez Şubesi"
+    },
+    "about": {
+        "heroTitle": "Varto'nun En Tatlı Hikayesi",
+        "heroSubtitle": "Geleneksel lezzetler, modern dokunuşlar ve yılların ustalığıyla harmanlanan, hamurunda sevgi olan bir lezzet yolculuğu.",
+        "sinceBadge": "1974'ten Beri Hizmetinizde",
+        "exploreStory": "Hikayemizi Keşfet",
+        "traditionalMastery": "Geleneksel Ustalık",
+        "traditionalMasteryDesc": "Yüzyıllık tarifleri ustalarımızın elinden sofralarınıza en saf haliyle taşıyoruz.",
+        "naturalIngredients": "Doğal Malzemeler",
+        "naturalIngredientsDesc": "Yöremizin en taze, katkısız ve doğal malzemelerini özenle seçip kullanıyoruz.",
+        "customerSatisfaction": "Müşteri Memnuniyeti",
+        "customerSatisfactionDesc": "Sizlerin gülümsemesi ve güveni bizim en büyük ve tek motivasyon kaynağımızdır.",
+        "branchTitle": "Varto Şubemiz",
+        "branchSubtitle": "Sıcak, samimi ve her zaman taze."
+    },
+    "footer": {
+        "description": "Varto'nun en tatlı buluşma noktası. Yılların tecrübesiyle hazırladığımız lezzetleri sizlerle buluşturuyoruz.",
+        "quickLinks": "Hızlı Bağlantılar",
+        "ourProducts": "Ürünlerimiz",
+        "contactInfo": "İletişim Bilgileri",
+        "copyright": "© {year} Öz Diyarbakır Pastanesi. Tüm hakları saklıdır.",
+        "privacyPolicy": "Gizlilik Politikası",
+        "termsOfUse": "Kullanım Şartları",
+        "followUs": "Bizi Takip Edin",
+        "followUsText": "Yeni tatlarımızdan, özel kampanyalarımızdan ve Varto'daki etkinliklerimizden haberdar olmak için sosyal medya hesaplarımızı takip edin."
+    },
+    "cta": {
+        "title": "Özel günleriniz için sipariş verin!",
+        "description": "Doğum günü, nişan, düğün veya özel kutlamalarınız için kişiye özel pasta tasarımları yapıyoruz. Hayalinizdeki pastayı birlikte tasarlayalım.",
+        "callNow": "Hemen Ara",
+        "whatsapp": "Whatsapp"
+    },
+    "language": {
+        "select": "Dil Seçimi",
+        "turkish": "Türkçe",
+        "english": "English",
+        "german": "Deutsch"
+    },
+    "404": {
+        "title": "Sayfa Bulunamadı",
+        "subtitle": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+        "backHome": "Ana Sayfaya Dön"
+    },
+    "loading": {
+        "text": "Lezzetler Yükleniyor...",
+        "preparing": "Hazırlanıyor"
+    },
+    "popup": {
+        "close": "Kapat",
+        "date": "Tarih",
+        "client": "Müşteri",
+        "category": "Kategori"
+    },
+    "reviews": {
+        "title": "Müşteri Yorumları",
+        "subtitle": "Deneyiminizi bizimle paylaşın!",
+        "sectionLabel": "Müşterilerimiz Ne Diyor?",
+        "formTitle": "Yorum Bırakın",
+        "ratingLabel": "Puanınız *",
+        "nameLabel": "Adınız *",
+        "namePlaceholder": "Adınızı yazın",
+        "commentLabel": "Yorumunuz *",
+        "commentPlaceholder": "Deneyiminizi paylaşın...",
+        "submitBtn": "Yorum Gönder",
+        "submitting": "Gönderiliyor...",
+        "emptyText": "Henüz yorum yapılmamış. İlk yorumu siz bırakın!",
+        "successMsg": "✅ Yorumunuz alındı! Onaylandıktan sonra yayınlanacaktır.",
+        "errorRating": "Lütfen bir puan seçin.",
+        "errorName": "Lütfen adınızı girin.",
+        "errorComment": "Lütfen en az 5 karakter yorum yazın.",
+        "errorSubmit": "Yorum gönderilemedi.",
+        "errorConnection": "Bağlantı hatası"
+    },
+    "accessibility": {
+        "skipToContent": "İçeriğe Atla",
+        "openMenu": "Menüyü Aç",
+        "closeMenu": "Menüyü Kapat",
+        "languageSelector": "Dil Seçici",
+        "socialMedia": "Sosyal Medya"
+    }
+}

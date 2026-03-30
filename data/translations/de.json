@@ -1,0 +1,191 @@
+{
+    "meta": {
+        "lang": "de",
+        "dir": "ltr",
+        "name": "Deutsch"
+    },
+    "nav": {
+        "home": "Startseite",
+        "products": "Produkte",
+        "about": "Über Uns",
+        "contact": "Kontakt",
+        "references": "Referenzen",
+        "cart": "Warenkorb",
+        "order": "Jetzt Bestellen",
+        "menu": "Menü"
+    },
+    "hero": {
+        "badge": "Varto / Muş",
+        "title": "Vartos",
+        "titleHighlight": "Süßeste",
+        "titleEnd": "Station",
+        "subtitle": "Traditionelle Aromen, moderne Präsentationen und gleichbleibende Qualität erwarten Sie bei Öz Diyarbakır Pastanesi.",
+        "exploreProducts": "Produkte Entdecken",
+        "contactUs": "Kontaktieren Sie Uns"
+    },
+    "sections": {
+        "whyUs": "Warum Öz Diyarbakır?",
+        "whyUsSubtitle": "Wir produzieren täglich mit Vartos natürlichsten Zutaten ohne Qualitätseinbußen.",
+        "quality": "Unsere Qualität",
+        "categories": "Kategorien",
+        "flavors": "Unsere Aromen",
+        "viewAll": "Alle Anzeigen",
+        "featuredProducts": "Empfohlene Produkte",
+        "featuredSubtitle": "Signaturaromen, zubereitet mit den Spezialrezepten unserer Meister, am meisten bevorzugt von Varto.",
+        "gallery": "Geschmacksgalerie",
+        "gallerySubtitle": "Kunstwerke aus unserer Küche.",
+        "timeline": "Zeitleiste",
+        "timelineSubtitle": "Eine Reise von einem kleinen Laden zum Herzen von Varto.",
+        "missionVision": "Unsere Mission & Vision",
+        "missionText": "Wir arbeiten daran, Frische in jeder Scheibe und Glück in jedem Bissen zu bieten. Während wir unsere traditionellen Rezepte bewahren, beziehen wir auch Innovationen der modernen Welt in unsere Küche ein.",
+        "references": "Unsere Referenzen",
+        "referencesSubtitle": "Unternehmens- und Einzelorganisationen, die wir mit Vertrauen bedienen."
+    },
+    "product": {
+        "price": "Preis",
+        "addToCart": "In den Warenkorb",
+        "view": "Ansehen",
+        "bestSeller": "Bestseller",
+        "new": "Neu",
+        "favorite": "Favorit",
+        "allCategories": "Alle",
+        "sortBy": "Empfohlen",
+        "sortPriceAsc": "Preis: Aufsteigend",
+        "sortPriceDesc": "Preis: Absteigend",
+        "sortNewest": "Neueste",
+        "showMore": "Mehr Aromen Anzeigen",
+        "dailyFresh": "Täglich Frische Produktion",
+        "noProductsInCategory": "Keine Produkte in dieser Kategorie gefunden."
+    },
+    "productsPage": {
+        "heroTitle": "Vartos",
+        "heroHighlight": "Süßes Erbe",
+        "heroSubtitle": "Unveränderter Geschmack und Qualität seit 1974."
+    },
+    "cart": {
+        "title": "Mein Warenkorb",
+        "subtitle": "Überprüfen Sie Ihre Produkte, bevor Sie Ihre Bestellung abschließen.",
+        "orderSummary": "Bestellübersicht",
+        "emptyTitle": "Ihr Warenkorb ist Leer",
+        "emptyText": "Sie haben noch keine Produkte in Ihren Warenkorb gelegt.",
+        "subtotal": "Zwischensumme",
+        "tax": "MwSt. (1%)",
+        "delivery": "Lieferung",
+        "free": "Kostenlos",
+        "total": "Gesamtsumme",
+        "customerInfo": "Kundeninformationen",
+        "customerName": "Vollständiger Name",
+        "customerNamePlaceholder": "Geben Sie Ihren vollständigen Namen ein",
+        "customerPhone": "Telefonnummer",
+        "customerPhonePlaceholder": "+90 5XX XXX XX XX",
+        "pickupDate": "Abholtermin",
+        "pickupDatePlaceholder": "Wählen Sie Ihren bevorzugten Abholtermin",
+        "pickupDateOptional": "(Optional)",
+        "orderNote": "Bestellnotiz (Optional)",
+        "orderNotePlaceholder": "Schreiben Sie hier Ihre Wünsche wie Kerzen, Sondertext usw...",
+        "orderViaWhatsapp": "Per WhatsApp Bestellen",
+        "orderInfo": "Ihre Bestelldetails werden automatisch zur Nachricht hinzugefügt.",
+        "secureContact": "Sicherer & Schneller Kontakt",
+        "remove": "Entfernen",
+        "requiredFields": "* Pflichtfelder",
+        "storePickupInfo": "Bestellungen werden in unserem Geschäft abgeholt.",
+        "storePickupNote": "Abholung im Geschäft"
+    },
+    "contact": {
+        "title": "Kontaktieren Sie Uns",
+        "subtitle": "Wir freuen uns, Sie an Ihrer Geschmacksstation in Muş Varto zu begrüßen.",
+        "badge": "Kontaktinformationen",
+        "address": "Adresse",
+        "phone": "Telefon",
+        "email": "E-Mail",
+        "emailAvailability": "Sie können uns rund um die Uhr schreiben.",
+        "workingHours": "Öffnungszeiten",
+        "weekdays": "Wochentage",
+        "weekend": "Wochenende",
+        "viewOnMap": "Auf Karte Anzeigen",
+        "getDirections": "Route Abrufen",
+        "openInMaps": "In Google Maps Öffnen",
+        "mapHint": "Klicken Sie, um die Karte zu navigieren",
+        "callNow": "Jetzt Anrufen",
+        "branch": "Varto Hauptfiliale"
+    },
+    "about": {
+        "heroTitle": "Vartos Süßeste Geschichte",
+        "heroSubtitle": "Eine Geschmacksreise, gemischt mit traditionellen Aromen, modernen Akzenten und jahrelanger Meisterschaft, mit Liebe im Teig.",
+        "sinceBadge": "Seit 1974 in Ihrem Dienst",
+        "exploreStory": "Entdecken Sie Unsere Geschichte",
+        "traditionalMastery": "Traditionelle Meisterschaft",
+        "traditionalMasteryDesc": "Wir bringen jahrhundertealte Rezepte aus den Händen unserer Meister in ihrer reinsten Form auf Ihre Tische.",
+        "naturalIngredients": "Natürliche Zutaten",
+        "naturalIngredientsDesc": "Wir wählen und verwenden sorgfältig die frischesten, zusatzfreien und natürlichen Zutaten aus unserer Region.",
+        "customerSatisfaction": "Kundenzufriedenheit",
+        "customerSatisfactionDesc": "Ihr Lächeln und Vertrauen sind unsere größte und einzige Motivationsquelle.",
+        "branchTitle": "Unsere Varto-Filiale",
+        "branchSubtitle": "Warm, aufrichtig und immer frisch."
+    },
+    "footer": {
+        "description": "Vartos süßester Treffpunkt. Wir bringen Ihnen die Aromen, die wir mit jahrelanger Erfahrung zubereiten.",
+        "quickLinks": "Schnelllinks",
+        "ourProducts": "Unsere Produkte",
+        "contactInfo": "Kontaktinfo",
+        "copyright": "© {year} Öz Diyarbakır Pastanesi. Alle Rechte vorbehalten.",
+        "privacyPolicy": "Datenschutzrichtlinie",
+        "termsOfUse": "Nutzungsbedingungen",
+        "followUs": "Folgen Sie Uns",
+        "followUsText": "Folgen Sie unseren Social-Media-Konten, um über unsere neuen Aromen, Sonderaktionen und Veranstaltungen in Varto auf dem Laufenden zu bleiben."
+    },
+    "cta": {
+        "title": "Bestellen Sie für Ihre besonderen Anlässe!",
+        "description": "Wir entwerfen individuelle Kuchen für Geburtstage, Verlobungen, Hochzeiten oder besondere Feiern. Lassen Sie uns gemeinsam Ihren Traumkuchen entwerfen.",
+        "callNow": "Jetzt Anrufen",
+        "whatsapp": "Whatsapp"
+    },
+    "language": {
+        "select": "Sprache Auswählen",
+        "turkish": "Türkçe",
+        "english": "English",
+        "german": "Deutsch"
+    },
+    "404": {
+        "title": "Seite Nicht Gefunden",
+        "subtitle": "Die gesuchte Seite existiert nicht oder wurde möglicherweise verschoben.",
+        "backHome": "Zurück zur Startseite"
+    },
+    "loading": {
+        "text": "Aromen Werden Geladen...",
+        "preparing": "Vorbereitung"
+    },
+    "popup": {
+        "close": "Schließen",
+        "date": "Datum",
+        "client": "Kunde",
+        "category": "Kategorie"
+    },
+    "reviews": {
+        "title": "Kundenbewertungen",
+        "subtitle": "Teilen Sie Ihre Erfahrung mit uns!",
+        "sectionLabel": "Was Unsere Kunden Sagen",
+        "formTitle": "Bewertung Abgeben",
+        "ratingLabel": "Ihre Bewertung *",
+        "nameLabel": "Ihr Name *",
+        "namePlaceholder": "Geben Sie Ihren Namen ein",
+        "commentLabel": "Ihre Bewertung *",
+        "commentPlaceholder": "Teilen Sie Ihre Erfahrung...",
+        "submitBtn": "Bewertung Senden",
+        "submitting": "Wird gesendet...",
+        "emptyText": "Noch keine Bewertungen. Seien Sie der Erste!",
+        "successMsg": "✅ Ihre Bewertung wurde empfangen! Sie wird nach Genehmigung veröffentlicht.",
+        "errorRating": "Bitte wählen Sie eine Bewertung.",
+        "errorName": "Bitte geben Sie Ihren Namen ein.",
+        "errorComment": "Bitte schreiben Sie mindestens 5 Zeichen.",
+        "errorSubmit": "Bewertung konnte nicht gesendet werden.",
+        "errorConnection": "Verbindungsfehler"
+    },
+    "accessibility": {
+        "skipToContent": "Zum Inhalt Springen",
+        "openMenu": "Menü Öffnen",
+        "closeMenu": "Menü Schließen",
+        "languageSelector": "Sprachauswahl",
+        "socialMedia": "Soziale Medien"
+    }
+}

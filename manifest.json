@@ -1,0 +1,77 @@
+{
+    "name": "Öz Diyarbakır Pastanesi",
+    "short_name": "Öz Diyarbakır",
+    "description": "Muş Varto'nun en köklü pastanesi. 1974'ten beri taze baklava, yaş pasta ve geleneksel tatlılar.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f0a08",
+    "theme_color": "#ec6d13",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "tr",
+    "categories": [
+        "food",
+        "shopping"
+    ],
+    "icons": [
+        {
+            "src": "./img/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "./img/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        },
+        {
+            "src": "./img/logo.ico",
+            "sizes": "16x16 32x32 48x48",
+            "type": "image/x-icon"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "./img/screenshots/screenshot-wide.svg",
+            "sizes": "1280x720",
+            "type": "image/svg+xml",
+            "form_factor": "wide"
+        },
+        {
+            "src": "./img/screenshots/screenshot-mobile.svg",
+            "sizes": "640x1136",
+            "type": "image/svg+xml",
+            "form_factor": "narrow"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Ürünler",
+            "short_name": "Ürünler",
+            "description": "Ürün menümüzü görüntüle",
+            "url": "/products.html",
+            "icons": [
+                {
+                    "src": "./img/logo.svg",
+                    "sizes": "any",
+                    "type": "image/svg+xml"
+                }
+            ]
+        },
+        {
+            "name": "İletişim",
+            "short_name": "İletişim",
+            "description": "Bize ulaşın",
+            "url": "/contact.html",
+            "icons": [
+                {
+                    "src": "./img/logo.svg",
+                    "sizes": "any",
+                    "type": "image/svg+xml"
+                }
+            ]
+        }
+    ]
+}

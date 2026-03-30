@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Referanslar | Öz Diyarbakır Pastanesi - Varto Muş</title>
+    <meta name="description"
+        content="Öz Diyarbakır Pastanesi kurumsal ve bireysel referansları. Düğün, nişan, doğum günü ve kurumsal etkinlikler için pasta ve tatlı siparişi.">
+    <meta name="keywords"
+        content="varto düğün pastası, muş nişan pastası, kurumsal pasta siparişi varto, toplu tatlı siparişi muş">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ozdiyarbakirpastanesi.com/references.html">
+    <link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/references.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/references.html?lang=en">
+    <link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/references.html?lang=de">
+    <link rel="alternate" hreflang="x-default" href="https://ozdiyarbakirpastanesi.com/references.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ozdiyarbakirpastanesi.com/references.html">
+    <meta property="og:title" content="Referanslar | Öz Diyarbakır Pastanesi - Varto Muş">
+    <meta property="og:description"
+        content="Düğün, nişan, doğum günü ve kurumsal etkinlikler için hazırladığımız referans çalışmalarını inceleyin.">
+    <meta property="og:image" content="https://ozdiyarbakirpastanesi.com/img/og-image.svg">
+    <meta property="og:image:alt" content="Oz Diyarbakir Pastanesi sosyal paylasim gorseli">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Öz Diyarbakır Pastanesi">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ozdiyarbakirpastanesi.com/references.html">
+    <meta name="twitter:title" content="Referanslar | Öz Diyarbakır Pastanesi - Varto Muş">
+    <meta name="twitter:description"
+        content="Düğün, nişan, doğum günü ve kurumsal etkinlikler için hazırladığımız referans çalışmalarını inceleyin.">
+    <meta name="twitter:image" content="https://ozdiyarbakirpastanesi.com/img/og-image.svg">
+    <meta name="twitter:image:alt" content="Oz Diyarbakir Pastanesi sosyal paylasim gorseli">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./img/logo.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <style>
+        /* References Grid */
+        .references-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: var(--space-6);
+        }
+
+        @media (min-width: 640px) {
+            .references-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .references-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Reference Card */
+        .reference-card {
+            cursor: pointer;
+            transition: all var(--transition-slow);
+        }
+
+        .reference-card:focus {
+            outline: 2px solid var(--color-primary);
+            outline-offset: 4px;
+        }
+
+        .reference-image-wrapper {
+            position: relative;
+            aspect-ratio: 16/10;
+            overflow: hidden;
+            border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+        }
+
+        .reference-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-slower);
+        }
+
+        .reference-card:hover .reference-image {
+            transform: scale(1.1);
+        }
+
+        .reference-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.6);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .reference-card:hover .reference-overlay {
+            opacity: 1;
+        }
+
+        .reference-overlay .material-symbols-outlined {
+            font-size: 48px;
+            color: white;
+        }
+
+        .reference-title {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            margin-bottom: var(--space-2);
+            transition: color var(--transition-fast);
+        }
+
+        .reference-card:hover .reference-title {
+            color: var(--color-primary);
+        }
+
+        .reference-client {
+            font-size: var(--text-sm);
+            color: var(--text-secondary);
+            margin-bottom: var(--space-2);
+        }
+
+        .reference-date {
+            font-size: var(--text-xs);
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">İçeriğe Atla</a>
+
+    <div id="header-container"></div>
+
+    <main id="main-content">
+        <section class="section">
+            <div class="container">
+                <div class="section-header text-center" style="margin-bottom: var(--space-12);">
+                    <span class="section-label" data-i18n="nav.references">Referanslar</span>
+                    <h1 class="section-title" data-i18n="sections.references">Referanslarımız</h1>
+                    <p class="section-subtitle" style="margin: 0 auto;" data-i18n="sections.referencesSubtitle">
+                        Güvenle hizmet verdiğimiz kurumsal ve bireysel organizasyonlar.
+                    </p>
+                </div>
+
+                <div id="references-grid" class="references-grid">
+                    <!-- References loaded dynamically -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="./js/config.js"></script>
+    <script src="./js/utils.js"></script>
+    <script src="./js/data.js"></script>
+    <script src="./js/router.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/components/loader.js"></script>
+    <script src="./js/components/header.js"></script>
+    <script src="./js/components/footer.js"></script>
+    <script src="./js/components/popup.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>

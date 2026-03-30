@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta Tags -->
+    <title>404 - Sayfa Bulunamadı | Öz Diyarbakır Pastanesi</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./img/logo.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--space-8);
+            background: radial-gradient(ellipse at center, var(--bg-card) 0%, var(--bg-primary) 70%);
+        }
+
+        .error-logo {
+            width: 150px;
+            height: 150px;
+            margin-bottom: var(--space-8);
+            animation: logoAnimation 3s ease-in-out infinite;
+        }
+
+        .error-logo-fallback {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--space-8);
+            animation: logoAnimation 3s ease-in-out infinite;
+        }
+
+        .error-logo-fallback .material-symbols-outlined {
+            font-size: 100px;
+            color: var(--color-primary);
+        }
+
+        @keyframes logoAnimation {
+
+            0%,
+            100% {
+                transform: scale(1) rotate(0deg);
+                filter: drop-shadow(0 0 20px rgba(236, 109, 19, 0.3));
+            }
+
+            25% {
+                transform: scale(1.05) rotate(-3deg);
+                filter: drop-shadow(0 0 30px rgba(236, 109, 19, 0.5));
+            }
+
+            50% {
+                transform: scale(1) rotate(0deg);
+                filter: drop-shadow(0 0 20px rgba(236, 109, 19, 0.3));
+            }
+
+            75% {
+                transform: scale(1.05) rotate(3deg);
+                filter: drop-shadow(0 0 30px rgba(236, 109, 19, 0.5));
+            }
+        }
+
+        .error-code {
+            font-size: clamp(6rem, 20vw, 12rem);
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: var(--space-4);
+            text-shadow: none;
+        }
+
+        .error-title {
+            font-size: var(--text-2xl);
+            color: var(--text-primary);
+            margin-bottom: var(--space-4);
+        }
+
+        .error-subtitle {
+            font-size: var(--text-base);
+            color: var(--text-secondary);
+            max-width: 400px;
+            margin-bottom: var(--space-8);
+            line-height: 1.7;
+        }
+
+        .error-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-4);
+        }
+
+        .error-decoration {
+            position: fixed;
+            pointer-events: none;
+            opacity: 0.05;
+        }
+
+        .error-decoration-1 {
+            top: 10%;
+            left: 5%;
+            font-size: 150px;
+            transform: rotate(-15deg);
+        }
+
+        .error-decoration-2 {
+            bottom: 10%;
+            right: 5%;
+            font-size: 120px;
+            transform: rotate(15deg);
+        }
+    </style>
+</head>
+
+<body>
+    <main class="error-page">
+        <!-- Decorations -->
+        <span class="material-symbols-outlined error-decoration error-decoration-1">bakery_dining</span>
+        <span class="material-symbols-outlined error-decoration error-decoration-2">cake</span>
+
+        <!-- Logo -->
+        <img src="./img/logo.svg" alt="Öz Diyarbakır Pastanesi" class="error-logo"
+            onerror="this.style.display='none';document.querySelector('.error-logo-fallback').style.display='flex';">
+        <div class="error-logo-fallback" style="display: none;">
+            <span class="material-symbols-outlined">bakery_dining</span>
+        </div>
+
+        <!-- Content -->
+        <div class="error-code">404</div>
+        <h1 class="error-title" data-i18n="404.title">Sayfa Bulunamadı</h1>
+        <p class="error-subtitle" data-i18n="404.subtitle">
+            Aradığınız sayfa mevcut değil veya taşınmış olabilir. Belki de tatlı bir şeyler arıyordunuz?
+        </p>
+
+        <!-- Actions -->
+        <div class="error-actions">
+            <a href="index.html" class="btn btn-primary btn-lg">
+                <span class="material-symbols-outlined">home</span>
+                <span data-i18n="404.backHome">Ana Sayfaya Dön</span>
+            </a>
+            <a href="products.html" class="btn btn-secondary btn-lg">
+                <span class="material-symbols-outlined">restaurant_menu</span>
+                <span data-i18n="nav.products">Ürünler</span>
+            </a>
+        </div>
+    </main>
+
+    <script src="./js/config.js"></script>
+    <script src="./js/utils.js"></script>
+    <script src="./js/data.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script>
+        // Initialize i18n for 404 page
+        document.addEventListener('DOMContentLoaded', async () => {
+            await i18n.init();
+        });
+    </script>
+</body>
+
+</html>

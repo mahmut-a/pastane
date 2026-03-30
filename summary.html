@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Primary Meta Tags -->
+    <title>Sipariş Özeti | Öz Diyarbakır Pastanesi - Varto Muş</title>
+    <meta name="title" content="Sipariş Özeti | Öz Diyarbakır Pastanesi - Varto Muş">
+    <meta name="description"
+        content="Öz Diyarbakır Pastanesi sipariş özeti. Seçtiğiniz ürünleri kontrol edin ve WhatsApp ile sipariş verin.">
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./img/logo.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/cart.css">
+    <link rel="stylesheet" href="./css/reviews.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">İçeriğe Atla</a>
+
+    <div id="header-container"></div>
+
+    <main id="main-content" class="cart-page">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="section-header" style="margin-bottom: var(--space-8);">
+                <span class="section-label" data-i18n="cart.title">Sepetim</span>
+                <h1 class="section-title" data-i18n="cart.orderSummary">Sipariş Özeti</h1>
+                <p class="section-subtitle" data-i18n="cart.subtitle">
+                    Siparişinizi tamamlamadan önce ürünlerinizi kontrol edin.
+                </p>
+            </div>
+
+            <div id="cart-content">
+                <!-- Cart content will be loaded dynamically -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Order Popup Modal -->
+    <div id="order-popup-overlay" class="order-popup-overlay">
+        <div class="order-popup">
+            <div class="order-popup-header">
+                <h2 class="order-popup-title">
+                    <span class="material-symbols-outlined">person</span>
+                    <span data-i18n="cart.customerInfo">Müşteri Bilgileri</span>
+                </h2>
+                <button class="order-popup-close" onclick="cart.closePopup()">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="order-popup-body">
+                <!-- Store Pickup Info Banner -->
+                <div class="popup-store-pickup-banner">
+                    <span class="material-symbols-outlined">storefront</span>
+                    <span data-i18n="cart.storePickupInfo">Siparişler mağazamızdan teslim alınmaktadır.</span>
+                </div>
+
+                <div class="popup-form-group">
+                    <label class="popup-form-label" for="popup-customer-name">
+                        <span data-i18n="cart.customerName">Adınız Soyadınız</span>
+                        <span class="required">*</span>
+                    </label>
+                    <input type="text" id="popup-customer-name" class="popup-form-input"
+                        data-i18n-placeholder="cart.customerNamePlaceholder" placeholder="Adınızı ve soyadınızı girin">
+                    <span id="popup-name-error" class="popup-error-message">Bu alan zorunludur</span>
+                </div>
+
+                <div class="popup-form-group">
+                    <label class="popup-form-label" for="popup-customer-phone">
+                        <span data-i18n="cart.customerPhone">Telefon Numaranız</span>
+                        <span class="required">*</span>
+                    </label>
+                    <input type="tel" id="popup-customer-phone" class="popup-form-input"
+                        data-i18n-placeholder="cart.customerPhonePlaceholder" placeholder="05XX XXX XX XX">
+                    <span id="popup-phone-error" class="popup-error-message">Geçerli bir telefon numarası girin</span>
+                </div>
+
+                <div class="popup-form-group">
+                    <label class="popup-form-label" for="popup-pickup-date">
+                        <span data-i18n="cart.pickupDate">Teslim Alma Tarihi</span>
+                        <span class="optional" data-i18n="cart.pickupDateOptional">(İsteğe Bağlı)</span>
+                    </label>
+                    <input type="datetime-local" id="popup-pickup-date" class="popup-form-input">
+                </div>
+
+                <div class="popup-form-group">
+                    <label class="popup-form-label" for="popup-order-note">
+                        <span data-i18n="cart.orderNote">Sipariş Notu (İsteğe Bağlı)</span>
+                    </label>
+                    <textarea id="popup-order-note" class="popup-form-textarea"
+                        data-i18n-placeholder="cart.orderNotePlaceholder"
+                        placeholder="Mum, özel yazı vb. isteklerinizi buraya yazabilirsiniz..."></textarea>
+                </div>
+
+                <div class="popup-form-hint">
+                    <span class="material-symbols-outlined" style="font-size: 14px;">info</span>
+                    <span data-i18n="cart.requiredFields">* zorunlu alanlar</span>
+                </div>
+            </div>
+            <div class="order-popup-footer">
+                <button class="popup-submit-btn" onclick="cart.submitOrder()">
+                    <span class="material-symbols-outlined">chat</span>
+                    <span data-i18n="cart.orderViaWhatsapp">WhatsApp ile Sipariş Ver</span>
+                </button>
+                <div class="popup-secure-note">
+                    <span class="material-symbols-outlined">verified</span>
+                    <span data-i18n="cart.secureContact">Güvenli & Hızlı İletişim</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reviews Section -->
+    <section class="reviews-page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="reviews.formTitle">Yorum Bırakın</h2>
+                <p class="section-subtitle" data-i18n="reviews.subtitle">Deneyiminizi bizimle paylaşın!</p>
+            </div>
+            <div id="review-form-container"></div>
+        </div>
+    </section>
+
+    <!-- Summary Footer -->
+    <footer class="summary-footer">
+        <div class="container">
+            <div class="summary-footer-content">
+                <img src="./img/logo.svg" alt="Öz Diyarbakır Pastanesi" class="summary-footer-logo"
+                    onerror="this.style.display='none';">
+                <p class="summary-footer-text" data-i18n="footer.description">
+                    Varto'nun en tatlı buluşma noktası. Yılların tecrübesiyle hazırladığımız lezzetleri sizlerle
+                    buluşturuyoruz.
+                </p>
+                <div class="summary-footer-links">
+                    <a href="" class="summary-footer-link" id="summary-link-products">
+                        <span class="material-symbols-outlined">restaurant_menu</span>
+                        <span data-i18n="nav.products">Ürünler</span>
+                    </a>
+                    <a href="" class="summary-footer-link" id="summary-link-contact">
+                        <span class="material-symbols-outlined">location_on</span>
+                        <span data-i18n="nav.contact">İletişim</span>
+                    </a>
+                    <a href="" class="summary-footer-link" id="summary-link-about">
+                        <span class="material-symbols-outlined">info</span>
+                        <span data-i18n="nav.about">Hakkımızda</span>
+                    </a>
+                </div>
+                <p class="summary-footer-copyright" data-i18n="footer.copyright">
+                    © <span id="summary-year"></span> Öz Diyarbakır Pastanesi. Tüm hakları saklıdır.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/config.js"></script>
+    <script src="./js/utils.js"></script>
+    <script src="./js/data.js"></script>
+    <script src="./js/router.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/components/loader.js"></script>
+    <script src="./js/components/header.js"></script>
+    <script src="./js/components/popup.js"></script>
+    <script src="./js/components/reviews.js"></script>
+    <script src="./js/app.js"></script>
+    <script>
+        // Cart functionality for summary page
+        const cart = {
+            items: [],
+
+            init() {
+                this.loadFromStorage();
+                this.render();
+                this.setupPopupEvents();
+            },
+
+            loadFromStorage() {
+                try {
+                    const stored = localStorage.getItem('cart');
+                    this.items = stored ? JSON.parse(stored) : [];
+                } catch (e) {
+                    this.items = [];
+                }
+            },
+
+            saveToStorage() {
+                localStorage.setItem('cart', JSON.stringify(this.items));
+            },
+
+            addItem(product, quantity = 1) {
+                const existing = this.items.find(item => item.id === product.id);
+                if (existing) {
+                    existing.quantity += quantity;
+                } else {
+                    this.items.push({ ...product, quantity });
+                }
+                this.saveToStorage();
+                this.render();
+            },
+
+            removeItem(productId) {
+                this.items = this.items.filter(item => item.id !== productId);
+                this.saveToStorage();
+                this.render();
+            },
+
+            updateQuantity(productId, quantity) {
+                if (quantity <= 0) {
+                    // Remove item if quantity is 0 or less
+                    this.removeItem(productId);
+                    return;
+                }
+                const item = this.items.find(item => item.id === productId);
+                if (item) {
+                    item.quantity = quantity;
+                    this.saveToStorage();
+                    this.render();
+                }
+            },
+
+            getTotal() {
+                return this.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            },
+
+            setupPopupEvents() {
+                // Close popup when clicking overlay
+                const overlay = document.getElementById('order-popup-overlay');
+                if (overlay) {
+                    overlay.addEventListener('click', (e) => {
+                        if (e.target === overlay) {
+                            this.closePopup();
+                        }
+                    });
+                }
+
+                // Close popup on Escape key
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape') {
+                        this.closePopup();
+                    }
+                });
+            },
+
+            openPopup() {
+                const overlay = document.getElementById('order-popup-overlay');
+                if (overlay) {
+                    overlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    // Focus on first input
+                    setTimeout(() => {
+                        document.getElementById('popup-customer-name')?.focus();
+                    }, 300);
+                }
+            },
+
+            closePopup() {
+                const overlay = document.getElementById('order-popup-overlay');
+                if (overlay) {
+                    overlay.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            },
+
+            validatePopupForm() {
+                let isValid = true;
+                const name = document.getElementById('popup-customer-name');
+                const phone = document.getElementById('popup-customer-phone');
+
+                // Reset errors
+                document.querySelectorAll('.popup-form-input, .popup-form-textarea').forEach(el => el.classList.remove('error'));
+                document.querySelectorAll('.popup-error-message').forEach(el => el.classList.remove('show'));
+
+                // Validate name
+                if (!name || !name.value.trim()) {
+                    name?.classList.add('error');
+                    document.getElementById('popup-name-error')?.classList.add('show');
+                    isValid = false;
+                }
+
+                // Validate phone - Turkish format
+                const phoneValue = phone?.value.trim().replace(/\s/g, '') || '';
+                const phoneDigits = phoneValue.replace(/[^0-9]/g, '');
+                if (!phone || phoneDigits.length < 10 || phoneDigits.length > 13) {
+                    phone?.classList.add('error');
+                    document.getElementById('popup-phone-error')?.classList.add('show');
+                    isValid = false;
+                }
+
+                return isValid;
+            },
+
+            async submitOrder() {
+                // Validate form first
+                if (!this.validatePopupForm()) {
+                    return;
+                }
+
+                const info = await dataService.getInfo();
+                if (!info) return;
+
+                const customerName = document.getElementById('popup-customer-name')?.value.trim() || '';
+                const customerPhone = document.getElementById('popup-customer-phone')?.value.trim() || '';
+                const pickupDate = document.getElementById('popup-pickup-date')?.value || '';
+                const note = document.getElementById('popup-order-note')?.value.trim() || '';
+
+                let message = '🧁 *Öz Diyarbakır Pastanesi Siparişi*\n\n';
+
+                // Customer Info
+                message += '👤 *Müşteri Bilgileri:*\n';
+                message += `• Ad Soyad: ${customerName}\n`;
+                message += `• Telefon: ${customerPhone}\n`;
+                message += '• Teslim: Mağazadan Alınacak\n';
+
+                // Add pickup date if specified
+                if (pickupDate) {
+                    const dateObj = new Date(pickupDate);
+                    const formattedDate = dateObj.toLocaleString('tr-TR', {
+                        weekday: 'long',
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                    message += `• İstenen Tarih: ${formattedDate}\n`;
+                }
+                message += '\n';
+
+                // Products
+                message += '📋 *Ürünler:*\n';
+                this.items.forEach(item => {
+                    message += `• ${i18n.localize(item.name)} x${item.quantity} - ${utils.formatPrice(item.price * item.quantity)}\n`;
+                });
+
+                message += `\n💰 *Toplam:* ${utils.formatPrice(this.getTotal())}\n`;
+
+                if (note) {
+                    message += `\n📝 *Not:* ${note}\n`;
+                }
+
+                const whatsappNumber = info.contact.whatsapp.replace(/[^0-9]/g, '');
+
+                // Build WhatsApp URL
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+                // Fire custom API order BEFORE navigating (keepalive ensures delivery)
+                try {
+                    const orderPayload = {
+                        customer_name: customerName,
+                        customer_phone: customerPhone,
+                        customer_note: note + (pickupDate ? ` | Teslim: ${new Date(pickupDate).toLocaleString('tr-TR')}` : ''),
+                        items: this.items.map(item => ({
+                            id: item.id,
+                            quantity: item.quantity,
+                            name: typeof item.name === 'object' ? (item.name.tr || item.name.en) : item.name
+                        })),
+                    };
+                    fetch(CONFIG.api.ordersEndpoint, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(orderPayload),
+                        keepalive: true
+                    }).catch(() => { });
+                } catch (e) { }
+
+                // Clear cart
+                this.items = [];
+                this.saveToStorage();
+
+                // Close popup and navigate to WhatsApp
+                this.closePopup();
+                window.location.href = whatsappUrl;
+            },
+
+            async render() {
+                const container = document.getElementById('cart-content');
+                if (!container) return;
+
+                // Wait for i18n to be ready
+                await new Promise(resolve => {
+                    const check = () => {
+                        if (window.i18n && window.i18n.translations && Object.keys(window.i18n.translations).length > 0) {
+                            resolve();
+                        } else {
+                            setTimeout(check, 50);
+                        }
+                    };
+                    check();
+                });
+
+                const info = await dataService.getInfo();
+
+                if (this.items.length === 0) {
+                    container.innerHTML = `
+                        <div class="empty-cart">
+                            <span class="material-symbols-outlined empty-cart-icon">shopping_cart</span>
+                            <h2 class="empty-cart-title" data-i18n="cart.emptyTitle">Sepetiniz Boş</h2>
+                            <p class="empty-cart-text" data-i18n="cart.emptyText">Henüz sepetinize ürün eklemediniz.</p>
+                            <a href="" class="btn btn-primary btn-lg" id="empty-cart-products-link">
+                                <span class="material-symbols-outlined">restaurant_menu</span>
+                                <span data-i18n="hero.exploreProducts">Ürünlere Göz At</span>
+                            </a>
+                        </div>
+                    `;
+                    i18n.applyTranslations();
+                    return;
+                }
+
+                const subtotal = this.getTotal();
+                const total = subtotal;
+
+                container.innerHTML = `
+                    <div class="cart-grid">
+                        <div class="cart-items">
+                            ${this.items.map(item => `
+                                <div class="cart-item" data-id="${item.id}">
+                                    <img src="${item.image.startsWith('./') ? item.image : (item.image.startsWith('http') ? item.image : './' + item.image)}" alt="${i18n.localize(item.name)}" class="cart-item-image" onerror="this.src='./img/baklava.webp'">
+                                    <div class="cart-item-content">
+                                        <h3 class="cart-item-title">${i18n.localize(item.name)}</h3>
+                                        <span class="cart-item-price">${utils.formatPrice(item.price)}</span>
+                                        <span class="cart-item-unit">${i18n.localize(item.unit)}</span>
+                                    </div>
+                                    <div class="cart-item-actions">
+                                        <div class="quantity-control">
+                                            <button class="quantity-btn" onclick="cart.updateQuantity('${item.id}', ${item.quantity - 1})">
+                                                <span class="material-symbols-outlined">remove</span>
+                                            </button>
+                                            <span class="quantity-value">${item.quantity}</span>
+                                            <button class="quantity-btn" onclick="cart.updateQuantity('${item.id}', ${item.quantity + 1})">
+                                                <span class="material-symbols-outlined">add</span>
+                                            </button>
+                                        </div>
+                                        <span class="remove-btn" onclick="cart.removeItem('${item.id}')" data-i18n="cart.remove">${i18n.t('cart.remove')}</span>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                        
+                        <div class="cart-summary">
+                            <h2 class="summary-title" data-i18n="cart.orderSummary">${i18n.t('cart.orderSummary')}</h2>
+                            
+                            <div class="summary-row">
+                                <span class="summary-label" data-i18n="cart.subtotal">${i18n.t('cart.subtotal')}</span>
+                                <span class="summary-value">${utils.formatPrice(subtotal)}</span>
+                            </div>
+                            
+                            <div class="summary-row">
+                                <span class="summary-label" data-i18n="cart.storePickupNote">${i18n.t('cart.storePickupNote')}</span>
+                                <span class="summary-value" style="color: #22c55e;" data-i18n="cart.free">${i18n.t('cart.free')}</span>
+                            </div>
+                            
+                            <div class="summary-total">
+                                <span class="summary-total-label" data-i18n="cart.total">${i18n.t('cart.total')}</span>
+                                <span class="summary-total-value">${utils.formatPrice(total)}</span>
+                            </div>
+                            
+                            <button class="order-btn" onclick="cart.openPopup()">
+                                <span class="material-symbols-outlined">chat</span>
+                                <span data-i18n="cart.orderViaWhatsapp">${i18n.t('cart.orderViaWhatsapp')}</span>
+                            </button>
+                            
+                            <div class="order-info">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">verified</span>
+                                <span data-i18n="cart.secureContact">${i18n.t('cart.secureContact')}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                i18n.applyTranslations();
+            }
+        };
+
+        // Initialize cart when DOM is ready
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => cart.init(), 200);
+            reviewsComponent.renderForm('review-form-container');
+            // Inject current year into copyright
+            const yearEl = document.getElementById('summary-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+            // Set router-based links
+            const productsLink = document.getElementById('summary-link-products');
+            const contactLink = document.getElementById('summary-link-contact');
+            const aboutLink = document.getElementById('summary-link-about');
+            const emptyCartLink = document.getElementById('empty-cart-products-link');
+            if (productsLink) productsLink.href = router.getUrl('products');
+            if (contactLink) contactLink.href = router.getUrl('contact');
+            if (aboutLink) aboutLink.href = router.getUrl('about');
+            if (emptyCartLink) emptyCartLink.href = router.getUrl('products');
+        });
+
+        // Make cart global
+        window.cart = cart;
+    </script>
+</body>
+
+</html>

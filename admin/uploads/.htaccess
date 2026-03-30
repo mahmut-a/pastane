@@ -1,0 +1,22 @@
+# Uploads Security Rules
+# PHP dosyalarının çalıştırılmasını engelle
+
+<FilesMatch "\.ph(p|tml|ar)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Sadece resim dosyalarına erişime izin ver
+<FilesMatch "\.(?i:jpg|jpeg|png|gif|webp|svg)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# Dizin listelemeyi kapat
+Options -Indexes
+
+# .htaccess'in üzerine yazılmasını engelle
+<Files ".htaccess">
+    Order deny,allow
+    Deny from all
+</Files>

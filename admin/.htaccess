@@ -1,0 +1,71 @@
+# Admin Panel Access Rules — OWASP Hardened
+# A05: Security Misconfiguration prevention
+
+# DirectoryIndex - admin paneli otomatik açılsın
+DirectoryIndex index.php
+
+# HTTPS zorla — sadece üretimde (A02: Cryptographic Failures)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP_HOST} !^localhost [NC]
+    RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Hassas dosyalara erişimi engelle (A01)
+<FilesMatch "\.(db|sqlite|sql|log|ini|env|bak|lock|md|yml|yaml)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# includes/ ve data/ klasörüne doğrudan erişimi engelle (A01)
+<IfModule mod_rewrite.c>
+    RewriteRule ^includes/ - [F,L]
+    RewriteRule ^data/ - [F,L]
+</IfModule>
+
+# Güvenlik başlıkları (A05)
+<IfModule mod_headers.c>
+    # XSS ve injection koruması
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # HSTS — HTTPS zorunlu (sadece HTTPS bağlantılarda gönderilir) (A02)
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
+    
+    # CSP — Content Security Policy (A03, A07)
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://ozdiyarbakirpastanesi.com; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    
+    # Permissions Policy (A05)
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
+    
+    # Cross-Origin headers — API erişimini engellemez
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+    # Cross-Origin-Resource-Policy kaldırıldı — API responslarını engelliyor
+    
+    # Server bilgisi gizle
+    Header always unset X-Powered-By
+    Header always unset Server
+</IfModule>
+
+# PHP bilgi sızıntısını engelle (A05)
+<IfModule mod_php.c>
+    php_flag expose_php Off
+</IfModule>
+
+# Dizin listelemeyi kapat (A01)
+Options -Indexes -ExecCGI
+
+# Dosya boyutu limiti (A04)
+LimitRequestBody 5242880
+
+# PHP güvenlik (A05)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 5M
+    php_value post_max_size 6M
+    php_value max_execution_time 30
+    php_value max_input_time 30
+</IfModule>

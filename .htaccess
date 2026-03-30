@@ -1,0 +1,143 @@
+﻿# =============================================
+# ÖZ DİYARBAKIR PASTANESİ - .htaccess
+# ozdiyarbakirpastanesi.com
+# =============================================
+
+# ---- HTTPS Yönlendirme ----
+# HTTP ile gelen tüm trafiği HTTPS'e yönlendir
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ---- admin.ozdiyarbakirpastanesi.com → /admin/ ----
+RewriteCond %{HTTP_HOST} ^admin\.ozdiyarbakirpastanesi\.com$ [NC]
+RewriteCond %{REQUEST_URI} !^/admin/ [NC]
+RewriteRule ^(.*)$ /admin/$1 [L]
+
+# ---- www → non-www Yönlendirme ----
+# www.ozdiyarbakirpastanesi.com → ozdiyarbakirpastanesi.com
+RewriteCond %{HTTP_HOST} ^www\.ozdiyarbakirpastanesi\.com [NC]
+RewriteRule ^(.*)$ https://ozdiyarbakirpastanesi.com/$1 [L,R=301]
+
+# ---- Temiz URL + Dil Bazlı Route'lar ----
+# Türkçe route'lar
+RewriteRule ^urunler/?$ /products.html [L]
+RewriteRule ^hakkimizda/?$ /about.html [L]
+RewriteRule ^referanslar/?$ /references.html [L]
+RewriteRule ^iletisim/?$ /contact.html [L]
+RewriteRule ^siparis/?$ /summary.html [L]
+RewriteRule ^gizlilik/?$ /privacy.html [L]
+RewriteRule ^kullanim-sartlari/?$ /terms.html [L]
+
+# İngilizce route'lar
+RewriteRule ^products/?$ /products.html [L]
+RewriteRule ^about/?$ /about.html [L]
+RewriteRule ^references/?$ /references.html [L]
+RewriteRule ^contact/?$ /contact.html [L]
+RewriteRule ^summary/?$ /summary.html [L]
+RewriteRule ^privacy/?$ /privacy.html [L]
+RewriteRule ^terms/?$ /terms.html [L]
+
+# Almanca route'lar
+RewriteRule ^produkte/?$ /products.html [L]
+RewriteRule ^ueber-uns/?$ /about.html [L]
+RewriteRule ^referenzen/?$ /references.html [L]
+RewriteRule ^kontakt/?$ /contact.html [L]
+RewriteRule ^zusammenfassung/?$ /summary.html [L]
+RewriteRule ^datenschutz/?$ /privacy.html [L]
+RewriteRule ^agb/?$ /terms.html [L]
+
+
+# ---- Statik Site Kuralları ----
+# Mevcut dosya veya klasör varsa doğrudan sun
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# ---- 404 Hata Sayfası ----
+ErrorDocument 404 /404.html
+
+# ---- Güvenlik Başlıkları ----
+<IfModule mod_headers.c>
+    # XSS koruması
+    Header set X-XSS-Protection "1; mode=block"
+    # İçerik türü sniffing engelle
+    Header set X-Content-Type-Options "nosniff"
+    # Clickjacking koruması
+    Header set X-Frame-Options "SAMEORIGIN"
+    # Referrer politikası
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    # HSTS — HTTPS zorunlu (1 yıl)
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
+    # CSP — Content Security Policy
+    Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://admin.ozdiyarbakirpastanesi.com; frame-src https://www.google.com https://maps.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://wa.me"
+    # Permissions Policy
+    Header set Permissions-Policy "camera=(), microphone=(), payment=(), usb=()"
+    # Server bilgisi gizle
+    Header always unset X-Powered-By
+    Header always unset Server
+</IfModule>
+
+# ---- GZIP Sıkıştırma ----
+# Dosyaları sıkıştırarak sayfa yükleme hızını artır
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE text/xml
+</IfModule>
+
+# ---- Tarayıcı Önbellekleme ----
+# Statik dosyaları tarayıcıda önbelleğe al (daha az sunucu isteği)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # HTML - sık güncellenir
+    ExpiresByType text/html "access plus 1 hour"
+    
+    # CSS & JavaScript - orta sıklıkta güncellenir
+    ExpiresByType text/css "access plus 1 week"
+    ExpiresByType application/javascript "access plus 1 week"
+    
+    # Görseller - nadiren güncellenir
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"  
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # JSON veri dosyaları
+    ExpiresByType application/json "access plus 1 hour"
+    
+    # Fontlar
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+</IfModule>
+
+# ---- Hassas Dosyaları Engelle ----
+# CSV, DB, log, env gibi hassas dosyalara doğrudan erişimi engelle
+<FilesMatch "\.(csv|db|sqlite|sql|log|env|bak)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# .htaccess dosyasına erişimi engelle
+<Files ".htaccess">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# ---- Dizin Listelemeyi Kapat ----
+Options -Indexes
+
+# ---- MIME Türleri ----
+<IfModule mod_mime.c>
+    AddType application/manifest+json .json
+    AddType image/webp .webp
+    AddType application/javascript .js
+    AddType text/css .css
+</IfModule>

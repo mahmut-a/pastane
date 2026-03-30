@@ -1,0 +1,23 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A140D"/>
+      <stop offset="1" stop-color="#EC6D13"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="138" y1="96" x2="1062" y2="534" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF3E8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1018" cy="109" r="132" fill="#F8C089" fill-opacity="0.18"/>
+  <circle cx="176" cy="522" r="168" fill="#FFDAB6" fill-opacity="0.12"/>
+  <rect x="138" y="96" width="924" height="438" rx="32" fill="url(#panel)" stroke="#FFD2AE" stroke-opacity="0.35"/>
+  <text x="190" y="210" fill="#FFDDBD" font-family="Georgia, 'Times New Roman', serif" font-size="36" letter-spacing="4">VARTO / MUS</text>
+  <text x="190" y="306" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700">Oz Diyarbakir</text>
+  <text x="190" y="388" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700">Pastanesi</text>
+  <text x="190" y="452" fill="#FFE9D5" font-family="Arial, Helvetica, sans-serif" font-size="28">Baklava, pasta ve geleneksel tatlilar 1974'ten beri</text>
+  <text x="190" y="493" fill="#FFE9D5" font-family="Arial, Helvetica, sans-serif" font-size="28">gunluk taze uretimle hazirlaniyor.</text>
+  <rect x="833" y="396" width="161" height="52" rx="26" fill="#FFF1E4"/>
+  <text x="866" y="430" fill="#9A4411" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">1974'ten beri</text>
+</svg>

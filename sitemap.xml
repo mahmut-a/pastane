@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- Ana Sayfa -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/?lang=de"/>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- Ürünler -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/products.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/products.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/products.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/products.html?lang=de"/>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Hakkımızda -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/about.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/about.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/about.html?lang=de"/>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- İletişim -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/contact.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/contact.html?lang=de"/>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Referanslar -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/references.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ozdiyarbakirpastanesi.com/references.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ozdiyarbakirpastanesi.com/references.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ozdiyarbakirpastanesi.com/references.html?lang=de"/>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <!-- Gizlilik Politikası -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/privacy.html</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <!-- Kullanım Koşulları -->
+  <url>
+    <loc>https://ozdiyarbakirpastanesi.com/terms.html</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+</urlset>
+

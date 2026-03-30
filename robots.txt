@@ -1,0 +1,18 @@
+﻿# Öz Diyarbakır Pastanesi - Robots.txt
+# https://ozdiyarbakirpastanesi.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://ozdiyarbakirpastanesi.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Admin paneli ve hassas dizinleri engelle
+Disallow: /admin/
+Disallow: /uploads/
+Disallow: /data/
+Disallow: /summary.html
+Disallow: /.git/

@@ -1,0 +1,29 @@
+# data/ dizini güvenlik kuralları
+# JSON ve translation dosyaları frontend tarafından okunuyor — erişime açık
+# DB, log ve diğer hassas dosyalar tamamen engelleniyor
+
+# Hassas dosya uzantılarını engelle (DB, log, backup, PHP, SQL vb.)
+<FilesMatch "\.(db|sqlite|sqlite3|sql|log|env|bak|php|csv|sh|conf)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Dizin listelemeyi kapat
+Options -Indexes
+
+# PHP çalıştırmayı tamamen engelle
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# .htaccess koruması
+<Files ".htaccess">
+    Order deny,allow
+    Deny from all
+</Files>

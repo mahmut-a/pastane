@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0a08"/>
+      <stop offset="100%" style="stop-color:#1a1210"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <text x="640" y="320" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="bold" fill="#ec6d13">Öz Diyarbakır Pastanesi</text>
+  <text x="640" y="380" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#a89080">1974'ten beri taze lezzetler</text>
+</svg>
